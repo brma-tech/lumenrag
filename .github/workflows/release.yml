@@ -29,7 +29,7 @@ jobs:
             runner: macos-15-intel
             smoke: true
           - target: macos-arm64
-            runner: macos-14
+            runner: macos-15
             smoke: true
     steps:
       - uses: actions/checkout@v4
